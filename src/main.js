@@ -32,5 +32,6 @@ tabs.forEach((t, i) => {
   });
 });
 
-const initial = tabs.find((t) => `#${t.id.replace('tab-', '')}` === location.hash) ?? tabs[0];
-select(initial);
+const fromHash = () => tabs.find((t) => `#${t.id.replace('tab-', '')}` === location.hash);
+select(fromHash() ?? tabs[0]);
+window.addEventListener('hashchange', () => { const t = fromHash(); if (t) select(t); });
