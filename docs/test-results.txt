@@ -1,0 +1,123 @@
+ ✓ tests/stats.test.js > Distributions vs SciPy > lgamma matches known values
+ ✓ tests/stats.test.js > Distributions vs SciPy > normCdf(-8)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normCdf(-5)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normCdf(-3)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normCdf(-1.959963984540054)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normCdf(-1)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normCdf(0)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normCdf(0.5)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normCdf(1.6448536269514722)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normCdf(2.5)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normCdf(6)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normInv(%g)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normInv(%g)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normInv(%g)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normInv(%g)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normInv(%g)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normInv(%g)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normInv(%g)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normInv(%g)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normInv(%g)
+ ✓ tests/stats.test.js > Distributions vs SciPy > normInv(%g)
+ ✓ tests/stats.test.js > Distributions vs SciPy > t two-sided p (t=1, df=1)
+ ✓ tests/stats.test.js > Distributions vs SciPy > t two-sided p (t=2, df=5)
+ ✓ tests/stats.test.js > Distributions vs SciPy > t two-sided p (t=-1.8608, df=17.776)
+ ✓ tests/stats.test.js > Distributions vs SciPy > t two-sided p (t=2.5, df=30)
+ ✓ tests/stats.test.js > Distributions vs SciPy > t two-sided p (t=4, df=100)
+ ✓ tests/stats.test.js > Distributions vs SciPy > t two-sided p (t=0.3, df=2.5)
+ ✓ tests/stats.test.js > Distributions vs SciPy > t two-sided p (t=10, df=8)
+ ✓ tests/stats.test.js > Distributions vs SciPy > tInv(0.975, df=1)
+ ✓ tests/stats.test.js > Distributions vs SciPy > tInv(0.975, df=5)
+ ✓ tests/stats.test.js > Distributions vs SciPy > tInv(0.975, df=17.776)
+ ✓ tests/stats.test.js > Distributions vs SciPy > tInv(0.975, df=120)
+ ✓ tests/stats.test.js > Distributions vs SciPy > tInv(0.995, df=10)
+ ✓ tests/stats.test.js > Distributions vs SciPy > tInv(0.9, df=3.5)
+ ✓ tests/stats.test.js > Distributions vs SciPy > Beta CDF x=0.3 a=2 b=5
+ ✓ tests/stats.test.js > Distributions vs SciPy > Beta CDF x=0.5 a=0.5 b=0.5
+ ✓ tests/stats.test.js > Distributions vs SciPy > Beta CDF x=0.05 a=51 b=951
+ ✓ tests/stats.test.js > Distributions vs SciPy > Beta CDF x=0.9 a=10 b=1.5
+ ✓ tests/stats.test.js > Distributions vs SciPy > Beta CDF x=0.0011 a=2 b=3000
+ ✓ tests/stats.test.js > Distributions vs SciPy > Beta quantile p=0.025 a=51 b=951
+ ✓ tests/stats.test.js > Distributions vs SciPy > Beta quantile p=0.975 a=51 b=951
+ ✓ tests/stats.test.js > Distributions vs SciPy > Beta quantile p=0.5 a=2 b=2
+ ✓ tests/stats.test.js > Distributions vs SciPy > Beta quantile p=0.025 a=1 b=1
+ ✓ tests/stats.test.js > Distributions vs SciPy > Beta quantile p=0.975 a=1601 b=30401
+ ✓ tests/stats.test.js > Distributions vs SciPy > chi-square sf x=3.841458820694124 df=1
+ ✓ tests/stats.test.js > Distributions vs SciPy > chi-square sf x=0.5 df=1
+ ✓ tests/stats.test.js > Distributions vs SciPy > chi-square sf x=10.83 df=1
+ ✓ tests/stats.test.js > Distributions vs SciPy > chi-square sf x=25 df=1
+ ✓ tests/stats.test.js > Distributions vs SciPy > chi-square sf x=6 df=3
+ ✓ tests/stats.test.js > Sample size — two proportions > R documentation: power.prop.test(p1=.50, p2=.75, power=.90) => n = 76.7
+ ✓ tests/stats.test.js > Sample size — two proportions > R documentation: power.prop.test(n=50, p1=.50, p2=.75) => power = 0.740
+ ✓ tests/stats.test.js > Sample size — two proportions > matches root-solved power equation: { p1: 0.5, p2: 0.75, alpha: 0.05, …(2) }
+ ✓ tests/stats.test.js > Sample size — two proportions > matches root-solved power equation: { p1: 0.05, p2: 0.055, …(3) }
+ ✓ tests/stats.test.js > Sample size — two proportions > matches root-solved power equation: { p1: 0.1, p2: 0.12, alpha: 0.05, …(2) }
+ ✓ tests/stats.test.js > Sample size — two proportions > matches root-solved power equation: { p1: 0.02, p2: 0.025, …(3) }
+ ✓ tests/stats.test.js > Sample size — two proportions > matches root-solved power equation: { p1: 0.3, p2: 0.25, alpha: 0.1, …(2) }
+ ✓ tests/stats.test.js > Sample size — two proportions > rejects zero effect and invalid rates
+ ✓ tests/stats.test.js > Sample size — two proportions > duration rounds up and handles zero traffic
+ ✓ tests/stats.test.js > Sample size — means (normal approximation) > within 1 visitor + 1% { sd: 10, delta: 1, alpha: 0.05, …(2) } of statsmodels t-based n: undefined
+ ✓ tests/stats.test.js > Sample size — means (normal approximation) > within 1 visitor + 1% { sd: 25, delta: 2, alpha: 0.05, …(2) } of statsmodels t-based n: undefined
+ ✓ tests/stats.test.js > Sample size — means (normal approximation) > within 1 visitor + 1% { sd: 5, delta: 2, alpha: 0.05, …(2) } of statsmodels t-based n: undefined
+ ✓ tests/stats.test.js > Sample size — means (normal approximation) > within 1 visitor + 1% { sd: 3, delta: 3, alpha: 0.05, …(2) } of statsmodels t-based n: undefined
+ ✓ tests/stats.test.js > Two-proportion z-test vs statsmodels > z, p, Wald CI, log-ratio CI, Fisher: { nA: 10000, cA: 500, nB: 10000, …(6) }
+ ✓ tests/stats.test.js > Two-proportion z-test vs statsmodels > z, p, Wald CI, log-ratio CI, Fisher: { nA: 32000, cA: 1600, nB: 32100, …(6) }
+ ✓ tests/stats.test.js > Two-proportion z-test vs statsmodels > z, p, Wald CI, log-ratio CI, Fisher: { nA: 1000, cA: 30, nB: 1000, …(6) }
+ ✓ tests/stats.test.js > Two-proportion z-test vs statsmodels > z, p, Wald CI, log-ratio CI, Fisher: { nA: 200, cA: 5, nB: 210, …(6) }
+ ✓ tests/stats.test.js > Two-proportion z-test vs statsmodels > z, p, Wald CI, log-ratio CI, Fisher: { nA: 50000, cA: 2510, nB: 49800, …(6) }
+ ✓ tests/stats.test.js > Two-proportion z-test vs statsmodels > textbook identity: z² equals the Pearson chi-square of the 2×2 table
+ ✓ tests/stats.test.js > Fisher exact (small samples) vs SciPy > { nA: 10, cA: 1, nB: 10, cB: 6, …(1) }
+ ✓ tests/stats.test.js > Fisher exact (small samples) vs SciPy > { nA: 20, cA: 0, nB: 20, cB: 5, …(1) }
+ ✓ tests/stats.test.js > Fisher exact (small samples) vs SciPy > { nA: 8, cA: 8, nB: 9, cB: 3, …(1) }
+ ✓ tests/stats.test.js > Fisher exact (small samples) vs SciPy > { nA: 100, cA: 0, nB: 100, cB: 0, p: 1 }
+ ✓ tests/stats.test.js > Fisher exact (small samples) vs SciPy > { nA: 3, cA: 1, nB: 4, cB: 2, p: 1 }
+ ✓ tests/stats.test.js > Welch t-test > R documentation: t.test(extra ~ group, data = sleep) => t = -1.8608, df = 17.776, p = 0.07939
+ ✓ tests/stats.test.js > Welch t-test > vs scipy.ttest_ind_from_stats: { meanA: 2.1, sdA: 8.5, nA: 5000, …(7) }
+ ✓ tests/stats.test.js > Welch t-test > vs scipy.ttest_ind_from_stats: { meanA: 10, sdA: 2, nA: 12, …(7) }
+ ✓ tests/stats.test.js > Welch t-test > vs scipy.ttest_ind_from_stats: { meanA: 0.75, sdA: 1.78901, …(8) }
+ ✓ tests/stats.test.js > Welch t-test > rejects n < 2 and zero variance
+ ✓ tests/stats.test.js > SRM check vs scipy.chisquare > { nA: 50000, nB: 50500, …(3) }
+ ✓ tests/stats.test.js > SRM check vs scipy.chisquare > { nA: 10000, nB: 10400, …(3) }
+ ✓ tests/stats.test.js > SRM check vs scipy.chisquare > { nA: 32000, nB: 32100, …(3) }
+ ✓ tests/stats.test.js > SRM check vs scipy.chisquare > { nA: 9000, nB: 11000, …(3) }
+ ✓ tests/stats.test.js > Bayesian Beta-Binomial vs numerical integration (SciPy quad) > P(B>A), expected loss, credible interval: { nA: 10000, cA: 500, nB: 10000, …(5) }
+ ✓ tests/stats.test.js > Bayesian Beta-Binomial vs numerical integration (SciPy quad) > P(B>A), expected loss, credible interval: { nA: 1000, cA: 30, nB: 1000, …(5) }
+ ✓ tests/stats.test.js > Bayesian Beta-Binomial vs numerical integration (SciPy quad) > P(B>A), expected loss, credible interval: { nA: 200, cA: 5, nB: 210, …(5) }
+ ✓ tests/stats.test.js > Bayesian Beta-Binomial vs numerical integration (SciPy quad) > P(B>A), expected loss, credible interval: { nA: 50, cA: 0, nB: 50, cB: 0, …(4) }
+ ✓ tests/stats.test.js > Bayesian Beta-Binomial vs numerical integration (SciPy quad) > P(B>A), expected loss, credible interval: { nA: 32000, cA: 1600, nB: 32100, …(5) }
+ ✓ tests/stats.test.js > Bayesian Beta-Binomial vs numerical integration (SciPy quad) > Monte Carlo difference interval is consistent with exact P(B>A)
+ ✓ tests/stats.test.js > Peeking table (Armitage et al. 1969) vs our simulation > { looks: 1, fpr_sim: 0.05038, …(1) }
+ ✓ tests/stats.test.js > Peeking table (Armitage et al. 1969) vs our simulation > { looks: 2, fpr_sim: 0.082965, …(1) }
+ ✓ tests/stats.test.js > Peeking table (Armitage et al. 1969) vs our simulation > { looks: 3, fpr_sim: 0.10651, …(1) }
+ ✓ tests/stats.test.js > Peeking table (Armitage et al. 1969) vs our simulation > { looks: 5, fpr_sim: 0.142115, …(1) }
+ ✓ tests/stats.test.js > Peeking table (Armitage et al. 1969) vs our simulation > { looks: 10, fpr_sim: 0.19365, …(1) }
+ ✓ tests/stats.test.js > Peeking table (Armitage et al. 1969) vs our simulation > { looks: 20, fpr_sim: 0.24852, …(1) }
+ ✓ tests/stats.test.js > Edge cases > zero conversions in both arms is flagged, not computed
+ ✓ tests/stats.test.js > Edge cases > zero conversions in one arm still returns a p-value but warns
+ ✓ tests/stats.test.js > Edge cases > 100% conversion in both arms is flagged
+ ✓ tests/stats.test.js > Edge cases > tiny samples trigger the small-sample warning
+ ✓ tests/stats.test.js > Edge cases > input validation catches impossible counts
+ ✓ tests/stats.test.js > Verdict logic > ships B when significant and sample reached
+ ✓ tests/stats.test.js > Verdict logic > says keep testing when below planned sample, even if significant
+ ✓ tests/stats.test.js > Verdict logic > keeps A when no significant difference at full sample
+ ✓ tests/stats.test.js > Verdict logic > keeps A when B is significantly worse
+ ✓ tests/stats.test.js > Verdict logic > SRM overrides a significant result
+ ✓ tests/rfm.test.js > Tie-safe quintile scoring > no ties: 10 distinct values -> two per quintile
+ ✓ tests/rfm.test.js > Tie-safe quintile scoring > order of input does not matter
+ ✓ tests/rfm.test.js > Tie-safe quintile scoring > matches pandas rank(method="min", pct=True) bucketing
+ ✓ tests/rfm.test.js > Tie-safe quintile scoring > identical values ALWAYS share a score (heavy ties)
+ ✓ tests/rfm.test.js > Tie-safe quintile scoring > recency: lower days = higher score, ties shared
+ ✓ tests/rfm.test.js > Tie-safe quintile scoring > all identical values -> everyone gets the lowest score of 1
+ ✓ tests/rfm.test.js > Segment mapping > every one of the 25 R×F cells maps to exactly one named segment
+ ✓ tests/rfm.test.js > Segment mapping > spot checks
+ ✓ tests/rfm.test.js > Parsing & cleaning > detects UCI Online Retail columns
+ ✓ tests/rfm.test.js > Parsing & cleaning > reports missing required columns
+ ✓ tests/rfm.test.js > Parsing & cleaning > parses ISO, US and day-first dates; rejects impossible dates
+ ✓ tests/rfm.test.js > Parsing & cleaning > drops missing dates, duplicates, bad amounts and returns — and counts each
+ ✓ tests/rfm.test.js > RFM metrics > computes recency vs snapshot (default = last date + 1 day), frequency and monetary
+ ✓ tests/rfm.test.js > RFM metrics > respects a custom snapshot and excludes later transactions
+ ✓ tests/rfm.test.js > RFM metrics > frequency counts distinct invoices when invoice IDs exist (UCI style line items)
+ ✓ tests/rfm.test.js > Synthetic sample end-to-end > has ~2,000 customers and the injected data-quality issues are caught
+ ✓ tests/rfm.test.js > Synthetic sample end-to-end > is deterministic (seeded)
+ ✓ tests/rfm.test.js > Synthetic sample end-to-end > every customer gets a named segment and shares sum to 1
+ ✓ tests/rfm.test.js > Synthetic sample end-to-end > CSV export has a header plus one line per customer

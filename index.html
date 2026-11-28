@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Experiment & Customer Lab — A/B testing and RFM segmentation</title>
+  <meta name="description" content="Browser-based A/B test analyzer (frequentist + Bayesian) and RFM customer segmentation with marketing playbooks." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231b64be'/%3E%3Cpath d='M8 22l5-7 4 4 7-10' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <span class="logo" aria-hidden="true"></span>
+        <div>
+          <h1>Experiment &amp; Customer Lab</h1>
+          <p class="tagline">Decide what to ship, and who to talk to — with the statistics shown, not hidden.</p>
+        </div>
+      </div>
+      <nav class="tabs" role="tablist" aria-label="Tools">
+        <button role="tab" id="tab-ab" aria-controls="panel-ab" aria-selected="true">A/B Test Analyzer</button>
+        <button role="tab" id="tab-rfm" aria-controls="panel-rfm" aria-selected="false" tabindex="-1">RFM Segmentation</button>
+        <button role="tab" id="tab-method" aria-controls="panel-method" aria-selected="false" tabindex="-1">Methodology &amp; Limitations</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section id="panel-ab" role="tabpanel" aria-labelledby="tab-ab"></section>
+    <section id="panel-rfm" role="tabpanel" aria-labelledby="tab-rfm" hidden></section>
+    <section id="panel-method" role="tabpanel" aria-labelledby="tab-method" hidden></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      Runs entirely in your browser — uploaded files never leave your device. Statistical functions are unit-tested against SciPy, statsmodels and R reference values.
+      <a href="https://github.com/zohebahmed08/experiment-customer-lab">Source on GitHub</a>.
+    </div>
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
